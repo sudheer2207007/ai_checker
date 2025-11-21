@@ -32,7 +32,7 @@ if uploaded_file:
             files = {"file": (uploaded_file.name, uploaded_file.getvalue())}
 
             try:
-                response = requests.post("http://127.0.0.1:8000/analyze", files=files)
+                response = requests.post("https://ai-reality-checker-758735213732.asia-south1.run.app/docs", files=files)
 
                 if response.status_code == 200:
                     data = response.json()
